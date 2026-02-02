@@ -6,6 +6,7 @@ import RegisterComplaint from './pages/RegisterComplaint';
 import TrackComplaint from './pages/TrackComplaint';
 import Admin from './pages/Admin';
 import { SERVICES } from './constants';
+import Layout from "./components/Layout";
 
 // Placeholder pages for simpler implementation
 const Placeholder = ({ title }: { title: string }) => (
